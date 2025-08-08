@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+tensorflow
+ipykernel
+requests
+tdqm
+pillow
+streamlit
+opencv
+FastAPI
